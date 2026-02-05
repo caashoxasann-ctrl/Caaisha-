@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments - Dental Clinic System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Appointment.html" class="active">Appointments</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Dental Clinic Management System</h2>
+
+        <h3>Patient Registration</h3>
+        <input type="text" id="name" placeholder="Patient Name">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="problem" placeholder="Dental Problem">
+        <button id="registerBtn">Register Patient</button>
+
+        <h3>Book Appointment</h3>
+        <select id="doctor">
+            <option value="">Select Doctor</option>
+            <option>Dr. Ali</option>
+            <option>Dr. Amina</option>
+        </select>
+        <input type="date" id="date">
+        <input type="time" id="time">
+        <button id="appointmentBtn">Book Appointment</button>
+
+        <h3>Prescription</h3>
+        <input type="text" id="medicine" placeholder="Medicine Name">
+        <button id="medicineBtn">Save Medicine</button>
+
+        <div class="message" id="message"></div>
+
+        <h3>Appointments List</h3>
+        <ul id="appointmentList"></ul>
+    </div>
+
+    <script src="p.js"></script>
+</body>
+
+</html>

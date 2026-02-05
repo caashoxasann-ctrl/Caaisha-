@@ -1,0 +1,272 @@
+/* Reset & Basics */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    /* Soft blue-gray */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #ffffff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    margin: 0 1.5rem;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+    display: inline-block;
+    /* Ensure they behave well on breaking */
+}
+
+nav a:hover,
+nav a.active {
+    color: #3498db;
+    /* Medical blue */
+}
+
+/* Page Containers */
+.page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section (Home) */
+.hero {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+/* Form Container (Appointment) */
+.container {
+    background: #ffffff;
+    max-width: 500px;
+    margin: 0 auto 40px;
+    /* Center centered */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+h2,
+h3 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 10px;
+}
+
+/* Form Elements */
+input,
+select {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 15px;
+    border: 1px solid #dde1e5;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fcfcfc;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Lists and Messages */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f8f9fa;
+    padding: 10px 15px;
+    border-left: 4px solid #3498db;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.message {
+    text-align: center;
+    margin: 15px 0;
+    min-height: 24px;
+}
+
+/* About & Contact Content */
+.content-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    line-height: 1.8;
+    color: #555;
+}
+
+.content-card h2 {
+    text-align: left;
+    color: #3498db;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.contact-label {
+    font-weight: bold;
+    color: #333;
+    width: 80px;
+    flex-shrink: 0;
+    /* Prevent label from shrinking */
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+
+    /* Navigation Stack */
+    nav {
+        padding: 1rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        border-bottom: 1px solid #f0f4f8;
+        padding-bottom: 5px;
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+
+    /* Adjust padding/margins for smaller screens */
+    .page-container {
+        padding: 0 15px;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .content-card {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* Contact page responsive fix */
+    .contact-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contact-label {
+        margin-bottom: 5px;
+        color: #3498db;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+}
